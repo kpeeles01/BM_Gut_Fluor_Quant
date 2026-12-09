@@ -1,8 +1,8 @@
 Software needed:
 - Jupyter Notebook or other software to read .ipynb ( https://jupyter.org/try )
 - ilastik ( https://www.ilastik.org/download )
-_
-_
+#
+#
 Included analysis:
 - Jupyter Notebook code to run analysis on _Drosophila_ gut basement membrane fluorescence
        - 3 channels ( muscle, fluorescence measuring, DAPI)
