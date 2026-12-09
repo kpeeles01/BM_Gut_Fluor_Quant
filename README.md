@@ -12,7 +12,7 @@ Included analysis:
 #
 #
 Input:
-- Folder with SumIP of _Drosophila_ gut surface with muscles clearly stained in channel 0
+- Folder with SumIP .tif of _Drosophila_ gut surface with muscles clearly stained in channel 0
 
 Output:
 - Spreadsheets with fluorescence and background values for each sample
