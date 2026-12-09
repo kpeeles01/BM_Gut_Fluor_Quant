@@ -4,8 +4,8 @@ Software needed:
 
 Included analysis:
 - Jupyter Notebook code to run analysis on _Drosophila_ gut basement membrane fluorescence
-      - 3 channels ( muscle, fluorescence measuring, DAPI)
-      - 4 channels ( muscle, fluorescence 1 (red), fluorescence 2 (green), DAPI)
+       - 3 channels ( muscle, fluorescence measuring, DAPI)
+       - 4 channels ( muscle, fluorescence 1 (red), fluorescence 2 (green), DAPI)
 - ilastik modules that the code uses
 
 Input:
